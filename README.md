@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm Omer Faruk Yerlikaya </h1>
+<h1 align="center">👋 Hi, I'm Ömer Faruk Yerlikaya </h1>
 
 <p align="center">
   <strong>Backend Developer</strong> • <strong>Java & Spring Boot</strong> • <strong>Computer Engineer</strong>
